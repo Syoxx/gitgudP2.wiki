@@ -9,4 +9,4 @@ If you spot a bug, then please raise an issue in our main GitHub project; likewi
 
 ## Email
 
-Email will be made in near future.
+(coming soon)
